@@ -44,15 +44,15 @@ const Routine = () => {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-[#020617] to-[#020617] text-white px-4 py-8">
+    <div className="min-h-screen w-screen bg-linear-to-br from-[#020617] to-[#020617] text-white px-4 py-8">
       <div className="max-w-5xl mx-auto">
 
         <button
-  onClick={() => navigate(-1)}
-  className="mb-6 px-3 py-1 rounded-full border border-slate-700 text-sm text-slate-300 hover:bg-slate-800 hover:text-white transition"
->
-  ← Back
-</button>
+          onClick={() => navigate(-1)}
+          className="mb-6 px-3 py-1 rounded-full border border-slate-700 text-sm text-slate-300 hover:bg-slate-800 hover:text-white transition"
+        >
+          ← Back
+        </button>
 
         {/* Header */}
         <h1 className="text-4xl font-bold mb-8 text-center tracking-wide">
@@ -89,10 +89,9 @@ const Routine = () => {
             <div
               key={item.id}
               className={`relative p-5 rounded-2xl border transition hover:-translate-y-1
-                ${
-                  item.done
-                    ? "bg-emerald-500/10 border-emerald-500"
-                    : "bg-slate-900 border-slate-800 hover:border-indigo-500"
+                ${item.done
+                  ? "bg-emerald-500/10 border-emerald-500"
+                  : "bg-slate-900 border-slate-800 hover:border-indigo-500"
                 }
               `}
             >
@@ -103,9 +102,8 @@ const Routine = () => {
 
               <h3
                 onClick={() => toggleDone(item.id)}
-                className={`mt-4 cursor-pointer text-lg font-medium ${
-                  item.done ? "line-through text-emerald-400" : ""
-                }`}
+                className={`mt-4 cursor-pointer text-lg font-medium ${item.done ? "line-through text-emerald-400" : ""
+                  }`}
               >
                 {item.title}
               </h3>

@@ -41,7 +41,7 @@ const Todo = () => {
     };
 
     return (
-        <div className="min-h-screen bg-linear-to-br from-slate-950 via-slate-900 to-slate-950 text-white flex items-center justify-center px-4">
+        <div className="min-h-screen w-screen bg-linear-to-br from-slate-950 via-slate-900 to-slate-950 text-white flex items-center justify-center px-4">
             <div className="bg-slate-900/80 backdrop-blur-xl p-6 rounded-2xl w-full max-w-md shadow-2xl border border-slate-800">
 
                 <button
